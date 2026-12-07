@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kova: food and fitness tracker</title>
+<meta name="description" content="Kova tracks your food, workouts, steps and progress in one simple Android app.">
+<style>
+  :root { --bg: #0f1513; --card: #18211e; --text: #eef3f1; --muted: #a3b2ad; --accent: #3ddc97; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); }
+  main { max-width: 760px; margin: 0 auto; padding: 56px 22px 40px; }
+  .logo { width: 72px; height: 72px; border-radius: 22px; background: var(--accent); color: #0f1513; display: grid; place-items: center; font-size: 42px; font-weight: 900; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.2rem); letter-spacing: -0.03em; line-height: 1.1; margin: 22px 0 12px; }
+  .lead { font-size: 1.2rem; color: var(--muted); margin: 0 0 36px; max-width: 34em; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; }
+  .card { background: var(--card); border-radius: 18px; padding: 20px; }
+  .card h2 { font-size: 1.05rem; margin: 0 0 6px; }
+  .card p { margin: 0; color: var(--muted); font-size: 0.96rem; }
+  h3 { margin: 44px 0 8px; font-size: 1.25rem; }
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); }
+  footer { max-width: 760px; margin: 0 auto; padding: 24px 22px 48px; color: var(--muted); font-size: 0.92rem; border-top: 1px solid #24302c; }
+  footer a { margin-inline-end: 18px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="logo" aria-hidden="true">K</div>
+  <h1>Food and fitness, in one place.</h1>
+  <p class="lead">Kova is an Android app that tracks what you eat, how you train and how you are progressing, with a daily plan built around your own goal.</p>
+
+  <div class="grid">
+    <div class="card"><h2>Food diary</h2><p>Log meals by search, barcode or a photo, with calories, protein, carbs and fat.</p></div>
+    <div class="card"><h2>Gym</h2><p>Routines, sets, personal records, rest timers and workout history.</p></div>
+    <div class="card"><h2>Steps and weight</h2><p>Reads steps, weight, sleep and workouts from Health Connect, so it works with most watches and scales.</p></div>
+    <div class="card"><h2>Your plan</h2><p>Daily calories and macros set from your goal weight and the pace you choose.</p></div>
+  </div>
+
+  <h3>Your data</h3>
+  <p>Kova works without an account, and everything stays on your phone. An optional free account backs up your data and lets you sign in on a new phone. Kova has no ads and does not sell your data. Read the <a href="privacy.html">privacy policy</a> for details.</p>
+
+  <h3>Get Kova</h3>
+  <p>Kova is in early testing on Android.</p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy policy</a>
+  <span>© 2026 Kova</span>
+</footer>
+</body>
+</html>
